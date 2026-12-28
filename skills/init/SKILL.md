@@ -30,9 +30,11 @@ shop-workspace/
    sh "${CLAUDE_SKILL_DIR}/../../scripts/kstack-init.sh" [path-to-repo]
    ```
 
-2. If it prints `ready`, say so and stop.
+2. If it prints `ready`, say so and skip to the end.
 3. Otherwise tell the user what is missing, and fix it:
    - **No git repo, or no `features/` or `worktree/`:** run it again with `--fix`.
    - **Wrong parent folder:** ask first, naming the old and new paths. Moving a repo breaks open editors, running processes and saved paths. If they agree, run it again with `--move`.
    - **No first commit:** ask the user what to commit. Do not commit files for them without asking.
 4. Run the check again and report the result. After a move, tell the user to restart Claude Code from the new path.
+
+Once the repo is ready, suggest `/kstack:seed-skills`, which copies in skills that fit the project.
