@@ -1,14 +1,14 @@
 ---
-name: kstack-feature-explore
-description: Define what a kstack feature is and write description.md, with acceptance criteria as functional and non-functional requirements. Use after kstack-feature-init, or when the user wants to pin down a feature's requirements.
+name: feature-explore
+description: Define what a kstack feature is and write description.md, with acceptance criteria as functional and non-functional requirements. Use after kstack:feature-init, or when the user wants to pin down a feature's requirements.
 argument-hint: "[description or ticket link]"
 ---
 
-# kstack-feature-explore
+# kstack:feature-explore
 
 Input: `$ARGUMENTS`
 
-Find the paths for this feature. If this fails, tell the user to run `/kstack-feature-init`:
+Find the paths for this feature. If this fails, tell the user to run `/kstack:feature-init`:
 
 ```sh
 sh "${CLAUDE_SKILL_DIR}/../../scripts/kstack-context.sh"
@@ -52,4 +52,4 @@ sh "${CLAUDE_SKILL_DIR}/../../scripts/kstack-context.sh"
 - Leave out how it will be built. That belongs in the design.
 - Do not invent numbers. If a target matters and nobody has given one, propose it and mark it as a proposal.
 
-Next step: `/kstack-feature-design`.
+Next step: `/kstack:feature-design`.

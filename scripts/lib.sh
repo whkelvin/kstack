@@ -38,7 +38,7 @@ resolve_workspace() {
     esac
     _dir=$(dirname "$_dir")
   done
-  [ -n "$KS_REPO" ] || die "not inside a kstack workspace; run /kstack-init first"
+  [ -n "$KS_REPO" ] || die "not inside a kstack workspace; run /kstack:init first"
   KS_REPO_NAME=$(basename "$KS_REPO")
   KS_WORKSPACE=$(dirname "$KS_REPO")
 }

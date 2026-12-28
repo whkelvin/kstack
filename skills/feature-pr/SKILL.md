@@ -1,12 +1,12 @@
 ---
-name: kstack-feature-pr
+name: feature-pr
 description: Open a pull request for a kstack feature from review.md, then watch its checks and fix failures until they pass.
 disable-model-invocation: true
 ---
 
-# kstack-feature-pr
+# kstack:feature-pr
 
-Find the paths, then read `review.md`. If it is missing, tell the user to run `/kstack-feature-build-verify`:
+Find the paths, then read `review.md`. If it is missing, tell the user to run `/kstack:feature-build-verify`:
 
 ```sh
 sh "${CLAUDE_SKILL_DIR}/../../scripts/kstack-context.sh"
@@ -40,4 +40,4 @@ If main has moved on and there are conflicts, merge main into the branch, run th
 
 Stop and ask the user if the same check fails three times, if the failure has nothing to do with this feature, or if the fix would change the design. Never disable a check or skip a test to get a pass.
 
-When everything passes, report the link and what you had to fix. **Do not merge the pull request.** After it is merged, the next step is `/kstack-feature-cleanup`.
+When everything passes, report the link and what you had to fix. **Do not merge the pull request.** After it is merged, the next step is `/kstack:feature-cleanup`.

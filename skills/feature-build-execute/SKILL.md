@@ -1,11 +1,11 @@
 ---
-name: kstack-feature-build-execute
+name: feature-build-execute
 description: Implement the tasks in a kstack feature's build.md, using subagents for parallel work and tracking progress in the file. Use after build.md exists.
 ---
 
-# kstack-feature-build-execute
+# kstack:feature-build-execute
 
-Find the paths, then read `description.md`, `design.md` and `build.md`. If `build.md` is missing, use the kstack-feature-build-plan skill first:
+Find the paths, then read `description.md`, `design.md` and `build.md`. If `build.md` is missing, use the kstack:feature-build-plan skill first:
 
 ```sh
 sh "${CLAUDE_SKILL_DIR}/../../scripts/kstack-context.sh"
@@ -44,4 +44,4 @@ Every module receives its dependencies from outside, so tests can pass in fakes.
 - Do not create a client, read the environment or call the system clock inside business logic.
 - Plain parameters are enough. Do not add a dependency injection framework unless the project already uses one.
 
-Next step: `/kstack-feature-build-test`.
+Next step: `/kstack:feature-build-test`.

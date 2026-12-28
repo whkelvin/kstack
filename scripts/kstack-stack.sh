@@ -32,7 +32,7 @@ resolve_feature "$name"
 [ -n "$KS_FEATURE_DIR" ] || die "no feature folder for '$KS_FEATURE'"
 file=$KS_WORKTREE/compose.kstack.yaml
 ports=$KS_FEATURE_DIR/.ports.env
-[ -f "$file" ] || die "missing $file; /kstack-feature-init explains how to write it"
+[ -f "$file" ] || die "missing $file; /kstack:feature-init explains how to write it"
 
 dc() {
   if [ -f "$KS_WORKTREE/.env" ]; then

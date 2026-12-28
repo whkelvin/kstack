@@ -85,7 +85,7 @@ fi
 if git remote get-url origin >/dev/null 2>&1; then
   ok "remote: origin"
 else
-  warn "no 'origin' remote: features will start from the local main, and /kstack-feature-pr will not work"
+  warn "no 'origin' remote: features will start from the local main, and /kstack:feature-pr will not work"
 fi
 
 [ "$problems" = 0 ] || { info "$problems problem(s)"; exit 1; }

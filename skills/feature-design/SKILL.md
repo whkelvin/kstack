@@ -1,11 +1,11 @@
 ---
-name: kstack-feature-design
+name: feature-design
 description: Design a kstack feature's APIs and database schema, and write design.md showing how each requirement is met. Use after description.md exists.
 ---
 
-# kstack-feature-design
+# kstack:feature-design
 
-Find the paths, then read `description.md`. If it is missing, tell the user to run `/kstack-feature-explore`:
+Find the paths, then read `description.md`. If it is missing, tell the user to run `/kstack:feature-explore`:
 
 ```sh
 sh "${CLAUDE_SKILL_DIR}/../../scripts/kstack-context.sh"
@@ -61,4 +61,4 @@ sh "${CLAUDE_SKILL_DIR}/../../scripts/kstack-context.sh"
 
 Leave out sections that do not apply, such as Database when nothing is stored.
 
-Next step: `/kstack-feature-build`.
+Next step: `/kstack:feature-build`.

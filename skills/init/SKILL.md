@@ -1,10 +1,10 @@
 ---
-name: kstack-init
-description: Check that a git repo is set up for the kstack feature workflow, and fix the folder layout if it is not. Use once per repo, before kstack-feature-init.
+name: init
+description: Check that a git repo is set up for the kstack feature workflow, and fix the folder layout if it is not. Use once per repo, before kstack:feature-init.
 argument-hint: "[path-to-repo]"
 ---
 
-# kstack-init
+# kstack:init
 
 Every kstack repo sits in a workspace folder. For a repo called `shop`:
 

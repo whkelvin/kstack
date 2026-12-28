@@ -1,11 +1,11 @@
 ---
-name: kstack-feature-build-plan
+name: feature-build-plan
 description: Break a kstack feature's design into tasks and write build.md, showing what must be done in sequence and what can be done in parallel. Use after design.md is approved.
 ---
 
-# kstack-feature-build-plan
+# kstack:feature-build-plan
 
-Find the paths, then read `description.md` and `design.md`. If `design.md` is missing, tell the user to run `/kstack-feature-design`:
+Find the paths, then read `description.md` and `design.md`. If `design.md` is missing, tell the user to run `/kstack:feature-design`:
 
 ```sh
 sh "${CLAUDE_SKILL_DIR}/../../scripts/kstack-context.sh"
@@ -59,4 +59,4 @@ Before you finish, check that:
 - every functional requirement and every ticked non-functional option belongs to a task
 - no two tasks in the same parallel phase list the same file
 
-Running this skill on its own ends here. Next step: `/kstack-feature-build-execute`.
+Running this skill on its own ends here. Next step: `/kstack:feature-build-execute`.
