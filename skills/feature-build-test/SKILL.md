@@ -1,9 +1,9 @@
 ---
-name: kstack-feature-build-test
+name: feature-build-test
 description: Write unit and integration tests for a kstack feature and run them until they pass. Use after the feature is implemented.
 ---
 
-# kstack-feature-build-test
+# kstack:feature-build-test
 
 Find the paths, then read the acceptance criteria in `description.md`, and `design.md`:
 
@@ -34,4 +34,4 @@ sh "${CLAUDE_SKILL_DIR}/../../scripts/kstack-context.sh"
 - If a test already failed before this feature, confirm that on main and report it.
 - If you cannot get a test to pass, stop and report it with its output.
 
-Next step: `/kstack-feature-build-verify`.
+Next step: `/kstack:feature-build-verify`.

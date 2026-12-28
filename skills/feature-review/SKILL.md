@@ -1,10 +1,10 @@
 ---
-name: kstack-feature-review
+name: feature-review
 description: "TODO: not built yet. Placeholder for reviewing a kstack feature."
 disable-model-invocation: true
 ---
 
-# kstack-feature-review
+# kstack:feature-review
 
 **TODO:** this skill has not been written yet.
 

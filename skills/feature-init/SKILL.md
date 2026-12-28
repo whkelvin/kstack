@@ -1,10 +1,10 @@
 ---
-name: kstack-feature-init
+name: feature-init
 description: Start a new feature in a kstack repo - creates the git worktree, feature folder and tmux session, and sets up a Docker Compose stack that can run beside other features. Use when the user wants to start work on a new feature.
 argument-hint: "[feature-name]"
 ---
 
-# kstack-feature-init
+# kstack:feature-init
 
 Feature name: `$ARGUMENTS`
 
@@ -37,4 +37,4 @@ Open the app at the address it prints and check that it responds. Then stop it w
 
 ## 3. Report
 
-Give the worktree path, the feature folder, the command to open the tmux session, and whether the stack runs. The next step is `/kstack-feature-explore`, run from the new session.
+Give the worktree path, the feature folder, the command to open the tmux session, and whether the stack runs. The next step is `/kstack:feature-explore`, run from the new session.

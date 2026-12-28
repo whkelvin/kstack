@@ -1,5 +1,4 @@
 {
   "name": "kstack",
-  "description": "Kelvin's feature workflow: explore, design, build, verify and ship each feature in its own worktree, tmux session and Docker stack",
-  "version": "2.0.0"
+  "description": "Kelvin's feature workflow: explore, design, build, verify and ship each feature in its own worktree, tmux session and Docker stack"
 }

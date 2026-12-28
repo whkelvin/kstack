@@ -1,11 +1,11 @@
 ---
-name: kstack-feature-cleanup
+name: feature-cleanup
 description: Remove a finished kstack feature's Docker containers, git worktree and tmux session. Keeps the branch and the feature folder.
 argument-hint: "[feature-name]"
 disable-model-invocation: true
 ---
 
-# kstack-feature-cleanup
+# kstack:feature-cleanup
 
 Feature name: `$ARGUMENTS`. If it is empty, get it from `sh "${CLAUDE_SKILL_DIR}/../../scripts/kstack-context.sh"`.
 

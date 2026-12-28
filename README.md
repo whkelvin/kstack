@@ -5,13 +5,21 @@ My feature workflow for Claude Code. Each feature gets its own git worktree, tmu
 ## Install
 
 ```sh
-git clone git@github.com:whkelvin/kstack.git
-./kstack/install.sh
+claude plugin marketplace add whkelvin/kstack
+claude plugin install kstack@kstack
 ```
 
-This links the skills into `~/.claude/skills`, so `git pull` updates them. `./install.sh --uninstall` removes the links.
+Restart Claude Code. The first skill to run is `/kstack:init`.
 
-It also works as a plugin, but Claude Code then adds a prefix: `/kstack:kstack-init`.
+## Update
+
+```sh
+claude plugin update kstack@kstack
+```
+
+Then restart Claude Code. To update automatically, run `/plugin`, open **Marketplaces**, select `kstack` and turn on auto-update.
+
+`plugin.json` has no `version` on purpose: every new commit on main then counts as an update.
 
 Needs `git`, `tmux`, `nvim`, `docker` with Compose, `jq`, `gh`, and `ss` or `lsof`.
 
@@ -19,18 +27,18 @@ Needs `git`, `tmux`, `nvim`, `docker` with Compose, `jq`, `gh`, and `ss` or `lso
 
 | Step | Skill | Output |
 |---|---|---|
-| Set up a repo, once | `/kstack-init` | `<repo>-workspace/` layout |
-| Start a feature | `/kstack-feature-init [name]` | worktree, tmux session, Docker stack |
-| Define it | `/kstack-feature-explore` | `description.md` |
-| Design it | `/kstack-feature-design` | `design.md` |
-| Build it | `/kstack-feature-build` | runs the four steps below |
-| - plan | `/kstack-feature-build-plan` | `build.md` |
-| - implement | `/kstack-feature-build-execute` | code |
-| - test | `/kstack-feature-build-test` | tests |
-| - verify | `/kstack-feature-build-verify` | `artifacts/`, `review.md` |
-| Review it | `/kstack-feature-review` | TODO |
-| Open the PR | `/kstack-feature-pr` | a pull request with passing checks |
-| Clean up | `/kstack-feature-cleanup [name]` | |
+| Set up a repo, once | `/kstack:init` | `<repo>-workspace/` layout |
+| Start a feature | `/kstack:feature-init [name]` | worktree, tmux session, Docker stack |
+| Define it | `/kstack:feature-explore` | `description.md` |
+| Design it | `/kstack:feature-design` | `design.md` |
+| Build it | `/kstack:feature-build` | runs the four steps below |
+| - plan | `/kstack:feature-build-plan` | `build.md` |
+| - implement | `/kstack:feature-build-execute` | code |
+| - test | `/kstack:feature-build-test` | tests |
+| - verify | `/kstack:feature-build-verify` | `artifacts/`, `review.md` |
+| Review it | `/kstack:feature-review` | TODO |
+| Open the PR | `/kstack:feature-pr` | a pull request with passing checks |
+| Clean up | `/kstack:feature-cleanup [name]` | |
 
 ## Layout
 
@@ -62,7 +70,7 @@ The steps that should work the same way every time are shell scripts in `scripts
 | `kstack-context.sh [name]` | Print a feature's paths |
 | `kstack-feature-cleanup.sh <name> [--dry-run] [--discard]` | Remove containers, worktree and session |
 
-Each app needs a `compose.kstack.yaml`. See [how to write one](skills/kstack-feature-init/references/compose.md).
+Each app needs a `compose.kstack.yaml`. See [how to write one](skills/feature-init/references/compose.md).
 
 ## Archive
 

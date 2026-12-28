@@ -1,9 +1,9 @@
 ---
-name: kstack-feature-build-verify
+name: feature-build-verify
 description: Run a kstack feature's stack, prove that each functional requirement works with screenshots or output, and write a draft PR in review.md. Use after the tests pass.
 ---
 
-# kstack-feature-build-verify
+# kstack:feature-build-verify
 
 Find the paths, then read the acceptance criteria in `description.md`:
 
@@ -70,4 +70,4 @@ Tests: <the command and its result>
 <Known gaps and follow-up work.>
 ```
 
-Next step: the user reviews `review.md`, then runs `/kstack-feature-pr`.
+Next step: the user reviews `review.md`, then runs `/kstack:feature-pr`.
