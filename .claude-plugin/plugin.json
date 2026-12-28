@@ -1,5 +1,5 @@
 {
-  "name": "feature-workflow",
-  "description": "Feature workflow skills: explore, execute and slash gh tickets. Run e2e agent in a loop with agentic loop",
-  "version": "1.0.10"
+  "name": "kstack",
+  "description": "Kelvin's feature workflow: explore, design, build, verify and ship each feature in its own worktree, tmux session and Docker stack",
+  "version": "2.0.0"
 }
