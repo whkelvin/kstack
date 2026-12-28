@@ -32,12 +32,11 @@ Needs `git`, `tmux`, `nvim`, `docker` with Compose, `jq`, `gh`, and `ss` or `lso
 | Start a feature | `/kstack:feature-init [name]` | worktree, tmux session, Docker stack |
 | Define it | `/kstack:feature-explore` | `description.md` |
 | Design it | `/kstack:feature-design` | `design.md` |
-| Build it | `/kstack:feature-build` | runs the four steps below |
+| Build it | `/kstack:feature-build` | runs the three steps below |
 | - plan | `/kstack:feature-build-plan` | `build.md` |
 | - implement | `/kstack:feature-build-execute` | code |
-| - test | `/kstack:feature-build-test` | tests |
-| - verify | `/kstack:feature-build-verify` | `artifacts/`, `review.md` |
-| Review it | `/kstack:feature-review` | TODO |
+| - test | `/kstack:feature-build-test` | unit and integration tests, `artifacts/tests.txt` |
+| Review it | `/kstack:feature-review` | `review.md`, with screenshots and raw output in `artifacts/` |
 | Open the PR | `/kstack:feature-pr` | a pull request with passing checks |
 | Clean up | `/kstack:feature-cleanup [name]` | |
 

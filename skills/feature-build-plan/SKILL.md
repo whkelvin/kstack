@@ -34,7 +34,7 @@ Settle what tasks share first: API contracts, types, schema, and module interfac
 # Build plan: <Feature name>
 
 **Type:** simple | split
-**Status:** planned | building | testing | verifying | done
+**Status:** planned | building | testing | done
 
 ## Order
 Phase 1 (sequence): T1

@@ -32,16 +32,6 @@ You are the only one who edits `build.md` and commits. The subagents share one w
 - The paths to the worktree, `description.md`, `design.md` and `build.md`, and its task number.
 - Change only the files listed for the task. If another file has to change, stop and report it.
 - Do not commit, switch branches, stash, or edit `build.md`.
-- Follow the dependency rule below.
 - Report what changed, the check that was run and its output, and anything that differs from the design.
-
-## Dependency rule
-
-Every module receives its dependencies from outside, so tests can pass in fakes. This covers databases, HTTP clients, queues, file storage, the clock, random values and configuration.
-
-- Pass them in as constructor or function parameters, using the style the codebase already has.
-- Create the real ones in one place, where the app starts.
-- Do not create a client, read the environment or call the system clock inside business logic.
-- Plain parameters are enough. Do not add a dependency injection framework unless the project already uses one.
 
 Next step: `/kstack:feature-build-test`.
