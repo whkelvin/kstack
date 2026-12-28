@@ -6,7 +6,7 @@ disable-model-invocation: true
 
 # kstack:feature-pr
 
-Find the paths, then read `review.md`. If it is missing, tell the user to run `/kstack:feature-build-verify`:
+Find the paths, then read `review.md`. If it is missing, tell the user to run `/kstack:feature-review`:
 
 ```sh
 sh "${CLAUDE_SKILL_DIR}/../../scripts/kstack-context.sh"
@@ -18,7 +18,7 @@ Run everything below from the worktree.
 
 - `git status` is clean. If not, show the user what is uncommitted and ask.
 - The branch has commits that main does not, and `git diff origin/HEAD...HEAD` contains only this feature. Look for secrets and leftover debug code.
-- `review.md` still matches the code. If there are commits after the one in `artifacts/verification.md`, tell the user that they have not been verified.
+- `review.md` still matches the code. If there are commits after the one it names under "How it was verified", tell the user that they have not been reviewed.
 
 ## 2. Open it
 
