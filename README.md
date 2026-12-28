@@ -81,7 +81,3 @@ Skills that only suit some projects, such as `react-best-practices`, live in `pr
 To add one, create `project-specific-skills/<name>/SKILL.md`. Its one-line `description` should name the framework or tool it is for, because that is how a match is found.
 
 Each project owns its copy, so changes here do not reach it until you run `/kstack:seed-skills` again. It asks before it replaces a copy that differs.
-
-## Archive
-
-The skills from before kstack are in `archive/skills/`. Claude Code does not load them.
