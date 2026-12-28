@@ -5,13 +5,21 @@ My feature workflow for Claude Code. Each feature gets its own git worktree, tmu
 ## Install
 
 ```sh
-git clone git@github.com:whkelvin/kstack.git
-./kstack/install.sh
+claude plugin marketplace add whkelvin/kstack
+claude plugin install kstack@kstack
 ```
 
-This links the skills into `~/.claude/skills`, so `git pull` updates them. `./install.sh --uninstall` removes the links.
+Restart Claude Code. Plugin skills carry the plugin's name, so the first one is `/kstack:kstack-init`. The tables below leave out the `kstack:` part.
 
-It also works as a plugin, but Claude Code then adds a prefix: `/kstack:kstack-init`.
+## Update
+
+```sh
+claude plugin update kstack@kstack
+```
+
+Then restart Claude Code. To update automatically, run `/plugin`, open **Marketplaces**, select `kstack` and turn on auto-update.
+
+`plugin.json` has no `version` on purpose: every new commit on main then counts as an update.
 
 Needs `git`, `tmux`, `nvim`, `docker` with Compose, `jq`, `gh`, and `ss` or `lsof`.
 
